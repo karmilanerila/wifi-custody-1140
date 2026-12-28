@@ -9,7 +9,7 @@ ENTRY = (
 def main() -> None:
     assert 0 < len(ENTRY) <= 180
     assert "\n" not in ENTRY
-    assert ENTRY.endswith("custody.")
+    assert ENTRY.endswith("filing for custody.")
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as f:
